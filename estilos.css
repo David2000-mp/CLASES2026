@@ -196,7 +196,7 @@ main{padding:0 16px 56px}
 .portada h1{font-size:clamp(40px,13.6vw,64px);white-space:nowrap;margin:10px 0 14px}
 .bajada{font-size:16px;margin-bottom:20px}
 .fecha{font-size:13px;margin-bottom:26px}
-.btn{justify-content:center;padding:15px 22px}
+.btn{justify-content:center;padding:15px 22px}.acciones{flex-direction:column;align-items:stretch;max-width:320px;margin:0 auto;gap:10px}
 .plana{padding:28px 0 0;gap:14px}
 .plana>section{padding:18px;border-radius:16px}
 .plana h2{font-size:24px;margin:0 0 16px}.btn-nota{align-self:stretch;justify-content:center;font-size:14px;padding:14px 16px}
