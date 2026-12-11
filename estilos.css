@@ -54,6 +54,11 @@ body{overflow-x:clip}
 
 .plana{padding:56px 0 8px}
 .plana>section{display:flex;flex-direction:column;background:#fff;border-radius:18px;padding:30px;box-shadow:var(--sombra)}
+.plana h2 a{color:inherit;text-decoration:none}.plana h2 a:hover{color:var(--vivo)}
+.plana .rotulo{align-self:flex-start;margin-bottom:14px}
+.btn-nota{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:14px 22px;border-radius:99px;background:var(--azul);color:#fff;font:700 15px/1.2 var(--rotulo);text-decoration:none;transition:background .2s,transform .2s}
+.btn-nota:hover{background:var(--vivo);transform:translateY(-2px)}
+.btn-nota svg{transition:transform .2s}.btn-nota:hover svg{transform:translateX(4px)}
 .rotulo{display:inline-block;font:700 11px/1 var(--rotulo);letter-spacing:.14em;text-transform:uppercase;color:var(--azul);background:var(--celeste);padding:8px 14px;border-radius:99px}
 .plana h2{font-weight:800;font-size:clamp(26px,3.4vw,38px);color:var(--azul);margin:0 0 22px;max-width:820px}
 
@@ -194,7 +199,7 @@ main{padding:0 16px 56px}
 .btn{justify-content:center;padding:15px 22px}
 .plana{padding:28px 0 0;gap:14px}
 .plana>section{padding:18px;border-radius:16px}
-.plana h2{font-size:26px;margin:12px 0 16px}
+.plana h2{font-size:24px;margin:0 0 16px}.btn-nota{align-self:stretch;justify-content:center;font-size:14px;padding:14px 16px}
 .seccion{font-size:27px;margin:52px 0 22px}
 .lista{gap:14px}
 .lista .nota{padding:22px 20px 18px;border-radius:16px}
