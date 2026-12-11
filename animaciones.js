@@ -12,3 +12,7 @@ const barra = document.querySelector('.progreso');
 const mide = () => barra.style.transform = `scaleX(${scrollY / Math.max(1, document.body.scrollHeight - innerHeight)})`;
 addEventListener('scroll', mide, { passive: true });
 mide();
+
+// En pantallas grandes el índice de los textos largos se muestra abierto
+const indice = document.querySelector('.indice details');
+if (indice && matchMedia('(min-width: 900px)').matches) indice.open = true;
