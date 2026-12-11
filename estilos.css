@@ -95,7 +95,7 @@ body{overflow-x:clip}
 .mosaico img{aspect-ratio:4/3}
 .mosaico .ancha img{aspect-ratio:16/9}
 .mosaico .ancha:last-child{grid-column:1/-1}.mosaico .ancha:last-child img{aspect-ratio:21/8;object-position:center 6%}
-.tira{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:900px;margin:40px auto 0}
+.tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:900px;margin:40px auto 0}
 .tira img{aspect-ratio:4/3}
 
 /* Artículos */
@@ -150,11 +150,14 @@ footer{background:var(--marino);color:#dbe8f6;font:400 14px/1.7 var(--texto)}
 @media (max-width:980px){.barra nav a{padding:11px 11px}.barra nav .inicio{margin-right:4px}}
 @media (max-width:1000px){
 .plana{grid-template-columns:1fr}
-.lateral{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.lateral{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .principal>div{flex:none;min-height:0;aspect-ratio:2/1}
 }
 @media (max-width:820px){
 .principal>div{aspect-ratio:3/2}
+.lateral{grid-template-columns:1fr}
+.pie{flex-direction:column;text-align:center;gap:20px;padding:40px 20px}.pie nav{justify-content:center;gap:0 22px}
+.mosaico .foto:not(.ancha):nth-child(5){grid-column:span 2}.mosaico .foto:not(.ancha):nth-child(5) img{aspect-ratio:16/9;object-position:center 30%}
 .barra{flex-direction:column;gap:8px;padding:12px 16px 8px;top:-56px}
 .logo img{width:160px}
 .barra nav{width:100%;justify-content:center}
@@ -188,7 +191,7 @@ main{padding:0 16px 56px}
 .lista h3{font-size:19px}
 .nota:active{background:#f4f9ff}
 .mosaico{gap:10px}.mosaico figcaption{font-size:12px}.mosaico img{aspect-ratio:1}.mosaico .ancha img{aspect-ratio:3/2}
-.mosaico .foto:not(.ancha):nth-child(5){grid-column:span 2}.mosaico .foto:not(.ancha):nth-child(5) img{aspect-ratio:3/2;object-position:center 30%}
+.mosaico .foto:not(.ancha):nth-child(5) img{aspect-ratio:3/2}
 .tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}
 .tira .foto{flex:0 0 82%;scroll-snap-align:center}
 .migas{margin-top:18px;font-size:12px}
@@ -196,7 +199,7 @@ article{margin:10px 0 0;border-radius:16px}
 article h1{font-size:29px}
 .capitular::first-letter{font-size:3em}.entrada{font-size:17px}
 .otras{flex-direction:column;font-size:15px}.otras a{flex:none}.otras a:last-child{text-align:left}
-.pie{flex-direction:column;text-align:center;gap:20px;padding:40px 20px}.pie nav{justify-content:center;gap:0 22px}
+
 }
 @media (max-width:370px){.barra nav a{padding:10px 6px;font-size:12px}.barra nav .inicio{padding:10px 10px 10px 9px;gap:5px}.barra nav .inicio svg{width:15px;height:15px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}}
